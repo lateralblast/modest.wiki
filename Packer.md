@@ -17,19 +17,19 @@ Create a KVM Packer Ubuntu 20.04 client:
 Create a Packer RHEL 7 Kickstart VirtualBox NAT client:
 
 ```
-./modest.rb --action create --name rhel71vb02 --type packer --os-type rhel --vm vbox --file /export/isos/rhel-server-7.1-x86_64-dvd.iso --network nat
+./modest.rb --action create --name rhel71vb02 --type packer --os-type rhel --vm vbox --file /export/isos/rhel-server-7.1-x86_64-dvd.iso --vmnetwork nat
 ```
 
 Create a Packer Windows 2012 R2 VMware Fusion NAT client:
 
 ```
-./modest.rb --action create --name win2k12r2vm01 --type packer --os-type win --vm fusion --file /export/isos/en_windows_server_2012_r2_with_update_x64_dvd_4065220.iso --verbose --defaults --network nat
+./modest.rb --action create --name win2k12r2vm01 --type packer --os-type win --vm fusion --file /export/isos/en_windows_server_2012_r2_with_update_x64_dvd_4065220.iso --verbose --defaults --vmnetwork nat
 ```
 
 Create a Packer RHEL 7.2 Kickstart VMware Fusion NAT client:
 
 ```
-./modest.rb --action create --name rhel72vm01 --type packer --os-type rhel --vm fusion --file /export/isos/rhel-server-7.2-x86_64-dvd.iso --network nat
+./modest.rb --action create --name rhel72vm01 --type packer --os-type rhel --vm fusion --file /export/isos/rhel-server-7.2-x86_64-dvd.iso --vmnetwork nat
 ```
 
 Create a Packer RHEL 7.1 Kickstart VMware Fusion hostonly network client:
@@ -976,7 +976,7 @@ Information:	Contents of file /var/lib/libvirt/images/export/clients/packer/kvm/
 Create a Windows 2012 R2 Virtual Box VM with NAT'd network:
 
 ```
-./modest.rb --action create --name win2k12r2vm01 --type packer --os-type win --vm vbox --file /export/isos/en_windows_server_2012_r2_with_update_x64_dvd_4065220.iso --verbose --defaults --network nat
+./modest.rb --action create --name win2k12r2vm01 --type packer --os-type win --vm vbox --file /export/isos/en_windows_server_2012_r2_with_update_x64_dvd_4065220.iso --verbose --defaults --vmnetwork nat
 
 /Users/spindler/Code/mode/methods/pk_client.rb:247: warning: duplicated key at line 253 ignored: :winrm_port
 Information:	Processing: /export/isos/en_windows_server_2012_r2_with_update_x64_dvd_4065220.iso
