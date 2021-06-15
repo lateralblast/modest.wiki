@@ -4,7 +4,7 @@ KVM Cloud Init Examples
 Create a Cloud Init VM:
 
 ```
-./modest.rb --action create --vm kvm --name nvubuntu2040vm01 --vcpus=2 --memory=4096 --boot hd,menu=on \
+./modest.rb --action create --vm kvm --name nvubuntu2004vm01 --vcpus=2 --memory=4096 --boot hd,menu=on \
 --disk "path=/var/lib/libvirt/images/nvubuntu2004vm01-seed.qcow2 path=/var/lib/libvirt/images/nvubuntu2004vm01.qcow2,device=disk" \
 --cpu host-passthrough --os-type linux --os-variant ubuntu20.04 --host-device 04:00.0 --features kvm_hidden=on --machine q35 \
 --graphics none --console pty,target_type=sclp --import --verbose --file /export/isos/Linux/Ubuntu/20.04/ubuntu-20.04-server-cloudimg-amd64.img \
