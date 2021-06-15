@@ -34,7 +34,7 @@ These commands are run on the deployment server.
 Configure ESXi service:
 
 ```
-./modest.rb --action add --file /export/isos/VMware/6.0/VMware-VMvisor-Installer-6.0.0-2494585.x86_64.iso
+./modest.rb --action add --file /export/isos/VMware/6.0/VMware-VMvisor-Installer-6.0.0-2494585.x86_64.iso --mode server
 ```
 
 Unconfigure an ESXi services:
