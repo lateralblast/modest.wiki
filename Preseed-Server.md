@@ -23,8 +23,8 @@ commands refer to the [Preseed Client Examples](5.6.-Preseed-Client-Examples).
 For client creation commands refer to either the [VirtualBox Examples](3.1.-VirtualBox-Examples)
 or [VMware Fusion Examples](3.2.-VMware-Fusion-Examples).
 
-Example Server Commands
------------------------
+Preseed Example Server Commands
+-------------------------------
 
 List all Preseed ISOs:
 
@@ -51,7 +51,7 @@ List Preseed server Images/Instances:
 ```
 
 Preseed Server Usage Examples
-----------------------------
+-----------------------------
 
 List Preseed server Images/Instances:
 

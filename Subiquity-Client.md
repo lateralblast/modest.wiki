@@ -27,7 +27,7 @@ For some VM examples of client creation commands refer to either the
 [VirtualBox Examples](VirtualBox) or [VMware Fusion Examples](VMware-Fusion).
 
 Subiquity Client Examples
------------------------
+-------------------------
 
 List Subiquity clients:
 
@@ -55,14 +55,15 @@ Delete Subiquity client:
 ./modest.rb --action delete --name r630p2
 ```
 
-Preseed Client Usage Examples
------------------------------
+Subiquity Client Usage Examples
+-------------------------------
 
 Create a subiquity client client that uses UEFI PXE boot that uses biosdevnames and eth1 as a network device:
 
 ```
 ./modest.rb --action create --name r630p2 --ip 192.168.11.115 --mac 20:47:47:95:8d:85 --service ubuntu_2
 0_04_3_live_x86_64 --verbose --defaults --nic eth1 --rootdisk sda --biostype efi --biosdevnames
+
 Information:  Setting option access to none
 Information:  Setting option acl to private
 Information:  Setting option action to create

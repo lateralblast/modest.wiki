@@ -23,36 +23,36 @@ commands refer to the [Subiquity Client Examples](Subiquity-Client).
 For client creation commands refer to either the [VirtualBox Examples](VirtualBox)
 or [VMware Fusion Examples](VMware-Fusion).
 
-Example Server Commands
------------------------
+Subiquity Example Server Commands
+---------------------------------
 
-List all Preseed ISOs:
+List all Subiquity ISOs:
 
 ```
 ./modest.rb --action list --type iso --method ci --dir /mnt/isos
 ```
 
-List all PS services:
+List all Subiquity services:
 
 ```
 ./modest.rb --action list --method ci --mode server
 ```
 
-Configure a PS service (from ISO):
+Configure a Subiquity service (from ISO):
 
 ```
 ./modest.rb --action add --mode server --file /mnt/ISOs/linux/ubuntu/20.04/ubuntu-20.04.3-live-server-am
 d64.iso
 ```
 
-List PS server Images/Instances:
+List Subiquity server Images/Instances:
 
 ```
 ./modest.rb --method ci --action list
 ```
 
-Preseed Server Usage Examples
-----------------------------
+Subiquity Server Usage Examples
+-------------------------------
 
 List Subiquity server Images/Instances:
 
@@ -78,7 +78,7 @@ Architecture:   x86_64
 Service Name:   ubuntu_15_04_x86_64
 ```
 
-Create a Ubuntu 20.04 Ubiquity install service:
+Create a Ubuntu 20.04 Subiquity install service:
 
 ```
 ./modest.rb --action add --mode server --file /mnt/ISOs/linux/ubuntu/20.04/ubuntu-20.04.3-live-server-am
