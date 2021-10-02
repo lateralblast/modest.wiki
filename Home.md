@@ -89,9 +89,13 @@ Command Line Examples
 
 [Packer Examples](Packer)
 
-[Debian/Ubuntu Linux Based Client Examples](Preseed-Client)
+[Debian/Ubuntu Linux Based Preseed Client Examples](Preseed-Client)
 
-[Debian/Ubuntu Linux Based Distribution Server Examples](Preseed-Server)
+[Debian/Ubuntu Linux Based Preseed Distribution Server Examples](Preseed-Server)
+
+[Ubuntu Linux Based Subiquity Client Examples](Subiquity-Client)
+
+[Ubuntu Linux Based Subiquity Distribution Server Examples](Subiquity-Server)
 
 [VMware Virtual Center Deployment Example](VCSA-Deployment)
 

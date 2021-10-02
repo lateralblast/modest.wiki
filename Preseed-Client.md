@@ -20,25 +20,25 @@ The commands are split into three types:
 This section refers to the client related commands. For the server related
 commands refer to the [Preseed Server Examples](Preseed-Server).
 
-For client creation commands refer to either the [VirtualBox Examples](VirtualBox)
-or [VMware Fusion Examples](VMware-Fusion).
+For some VM examples of client creation commands refer to either the
+[VirtualBox Examples](VirtualBox) or [VMware Fusion Examples](VMware-Fusion).
 
 Preseed Client Examples
 -----------------------
 
-List PS clients:
+List Preseed clients:
 
 ```
 ./modest.rb --action list --method ps
 ```
 
-Create PS client:
+Create Pressed client:
 
 ```
 ./modest.rb --action create --name ubuntu1310vm01 --mac 08:00:27:BA:34:7C --arch x86_64 --ip 192.168.1.196 --service ubuntu_13_10_x86_64
 ```
 
-Delete PS client:
+Delete Preseed client:
 
 ```
 ./modest.rb --action delete --name ubuntu1310vm01
