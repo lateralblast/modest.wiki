@@ -47,7 +47,7 @@ Configure a Preseed service (from ISO):
 List Preseed server Images/Instances:
 
 ```
-./modest.rb --method ps --action list
+./modest.rb --action list --type service --method ps
 ```
 
 Preseed Server Usage Examples
