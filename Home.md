@@ -89,6 +89,8 @@ Command Line Examples
 
 [Packer Examples](Packer)
 
+[Multipass Examples](Multipass)
+
 [Debian/Ubuntu Linux Based Preseed Client Examples](Preseed-Client)
 
 [Debian/Ubuntu Linux Based Preseed Distribution Server Examples](Preseed-Server)
