@@ -52,6 +52,18 @@ Architecture:	arm64
 Service Name:	minikube_is_local_kubernetes_latest_arm64
 ```
 
+Stop Multipass VM:
+
+```
+./modest.rb --action stop --name ubuntu2004vm02 --vm multipass
+```
+
+Start Multipass VM:
+
+```
+./modest.rb --action start --name ubuntu2004vm02 --vm multipass
+```
+
 Multipass Creation Examples
 ---------------------------
 
