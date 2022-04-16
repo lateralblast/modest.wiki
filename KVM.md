@@ -7,12 +7,19 @@ List KVM VMs:
 ./modest.rb --action list --vm kvm
 
 Available KVM clients:
+
+ubuntu2204vm01 ip=none mac= status=running
 ```
 
 Connect to an existing running KVM VM:
 
 ```
+./modest.rb --action connect --vm kvm --name ubuntu2204vm01
+Information:	 Connecting to KVM VM ubuntu2204vm01
+Connected to domain 'ubuntu2204vm01'
+Escape character is ^] (Ctrl + ])
 
+ubuntu2204vm01 login:
 ```
 
 
