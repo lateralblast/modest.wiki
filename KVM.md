@@ -31,7 +31,10 @@ A simple example of creating a Cloud Init VM, without building/booting it, where
 ```
 ./modest.rb --action create --vm kvm --name ubuntu2204vm01 --file /export/isos/jammy-server-cloudimg-amd64.img --nobuild
 
-Command:	virt-install --name ubuntu2204vm01 --vcpus 1 --memory 2048 --cpu host-passthrough --os-type linux --os-variant ubuntu20.04 --machine q35 --mac 52:54:00:3B:7D:16 --import --boot hd,menu=on --disk /var/lib/libvirt/images/ubuntu2204vm01-seed.qcow2,device=cdrom --disk /var/lib/libvirt/images/ubuntu2204vm01.qcow2,device=disk --network bridge=virbr0 --graphics none --console pty,target_type=virtio --features kvm_hidden=on --arch x86_64 --machine q35 --noreboot
+Command:	virt-install --name ubuntu2204vm01 --vcpus 1 --memory 2048 --cpu host-passthrough --os-type linux \
+--os-variant ubuntu20.04 --machine q35 --mac 52:54:00:3B:7D:16 --import --boot hd,menu=on \
+--disk /var/lib/libvirt/images/ubuntu2204vm01-seed.qcow2,device=cdrom --disk /var/lib/libvirt/images/ubuntu2204vm01.qcow2,device=disk \
+--network bridge=virbr0 --graphics none --console pty,target_type=virtio --features kvm_hidden=on --arch x86_64 --machine q35 --noreboot
 ```
 
 
