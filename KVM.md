@@ -11,6 +11,12 @@ Available KVM clients:
 ubuntu2204vm01 ip=none mac= status=running
 ```
 
+To start/boot a KVM VM:
+
+```
+./modest.rb --action boot --vm kvm --name ubuntu2204vm01
+```
+
 Connect to an existing running KVM VM:
 
 ```
@@ -22,6 +28,11 @@ Escape character is ^] (Ctrl + ])
 ubuntu2204vm01 login:
 ```
 
+Delete a KVM VM:
+
+```
+./modest.rb --action delete --vm kvm --name ubuntu2204vm01
+```
 
 KVM Cloud Init Examples
 -----------------------
