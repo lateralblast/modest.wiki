@@ -472,7 +472,7 @@ Information:	Setting option basedir to /var/lib/libvirt/images
 Information:	Setting option swapfs to linux-swap
 Information:	Setting option swapsize to 8192
 Information:	Setting option aibasedir to /export/auto_install
-Information:	Setting option apacheallow to 
+Information:	Setting option apacheallow to
 Information:	Setting option autoreg to disable
 Information:	Setting option script to ./modest.rb
 Information:	Setting option scriptfile to /home/spindler/Code/modest/modest.rb
@@ -515,7 +515,7 @@ Information:	Setting option noreboot to false
 Information:	Setting option organisation to Multi OS Deployment Server
 Information:	Setting option ovftarurl to https://github.com/richardatlateralblast/ottar/blob/master/vmware-ovftools.tar.gz?raw=true
 Information:	Setting option ovfdmgurl to https://github.com/richardatlateralblast/ottar/blob/master/VMware-ovftool-4.1.0-2459827-mac.x64.dmg?raw=true
-Information:	Setting option rpm2cpiobin to 
+Information:	Setting option rpm2cpiobin to
 Information:	Setting option security to none
 Information:	Setting option severadmin to root
 Information:	Setting option serversize to small
@@ -534,7 +534,7 @@ Information:	Setting option tmpdir to /tmp
 Information:	Setting option thindiskmode to true
 Information:	Setting option ubuntumirror to mirror.aarnet.edu.au
 Information:	Setting option ubuntudir to /ubuntu
-Information:	Setting option uuid to 
+Information:	Setting option uuid to
 Information:	Setting option unmasked to false
 Information:	Setting option usemirror to false
 Information:	Setting option user to spindler
@@ -601,7 +601,7 @@ Information:	Setting VM type to kvm
 Information:	Setting model to vmware
 Information:	Checking if internal network '192.168.122.0/24' is able to access ports on server
 Executing:	sudo sh -c 'ufw status |grep '192.168.122.0/24''
-Output:		Anywhere                   ALLOW       192.168.122.0/24          
+Output:		Anywhere                   ALLOW       192.168.122.0/24
 Information:	Checking VM ubuntu2004vm02 exists
 Executing:	sudo sh -c 'virsh list --all'
 Output:		 Id   Name          State
@@ -758,7 +758,7 @@ d-i clock-setup/utc string false
 d-i mirror/country string manual
 d-i mirror/http/hostname string au.archive.ubuntu.com
 d-i mirror/http/directory string /ubuntu
-d-i mirror/http/proxy string 
+d-i mirror/http/proxy string
 d-i pkgsel/update-policy select none
 d-i tasksel/first multiselect openssh-server
 d-i pkgsel/include string nfs-common openssh-server setserial net-tools ansible jq ipmitool screen ruby-build git cryptsetup
@@ -790,7 +790,7 @@ d-i passwd/make-user boolean true
 d-i passwd/root-password-crypted password $1$aK3kUwQu$wPrwia.y9ZqyHCxDoh5NY0
 d-i grub-installer/only_debian boolean true
 d-i grub-installer/bootdev string /dev/vda
-d-i finish-install/reboot_in_progress note 
+d-i finish-install/reboot_in_progress note
 d-i preseed/late_command string in-target wget -O /tmp/post_install.sh http://192.168.122.1:8888/kvm/ubuntu2004vm02/ubuntu2004vm02_post.sh ; in-target chmod 700 /tmp/post_install.sh ; in-target sh /tmp/post_install.sh
 
 Information:	Creating post install script /var/lib/libvirt/images/export/clients/packer/kvm/ubuntu2004vm02/ubuntu2004vm02_post.sh
@@ -1023,7 +1023,7 @@ Determining:	Default host IP
 Executing:	sudo sh -c 'ifconfig en0 |grep inet |grep -v inet6'
 Information:	Setting VM type to vbox
 Information:	Setting console mode to: text
-Information:	Setting model to: 
+Information:	Setting model to:
 Information:	Processing: /export/isos/en_windows_server_2012_r2_with_update_x64_dvd_4065220.iso
 Checking:	Existing mounts
 Executing:	df |awk '{print $NF}' |grep '^/cdrom$'
@@ -1118,8 +1118,8 @@ Information:	Setting parameter admin_fullname to Sys Admin
 Information:	Processing value for admin_password
 Information:	Setting parameter admin_password to YYYY
 Information:	Processing value for license_key
-Information:	Setting parameter license_key to 
-Information:	Setting parameter license_key to 
+Information:	Setting parameter license_key to
+Information:	Setting parameter license_key to
 Information:	Processing value for search_domain
 Information:	Setting parameter search_domain to lab.net
 Information:	Processing value for install_shell
@@ -1417,7 +1417,7 @@ Information:	Contents of Windows powershell file: /export/clients/packer/vbox/wi
 Executing:	cat /export/clients/packer/vbox/win2k12r2vm01/post_install.ps1
 Output:		netsh advfirewall firewall set rule group="remote administration" new enable=yes
 Output:		netsh advfirewall firewall add rule name="Open Port 5985" dir=in action=allow protocol=TCP localport=5985
-Output:		
+Output:
 Output:		winrm quickconfig -q
 Output:		winrm quickconfig -transport:http
 Output:		winrm set winrm/config '@{MaxTimeoutms="7200000"}'
@@ -1427,7 +1427,7 @@ Output:		winrm set winrm/config/winrs '@{MaxShellsPerUser="0"}'
 Output:		winrm set winrm/config/service '@{AllowUnencrypted="true"}'
 Output:		winrm set winrm/config/service/auth '@{Basic="true"}'
 Output:		winrm set winrm/config/client/auth '@{Basic="true"}'
-Output:		
+Output:
 Output:		net stop winrm
 Output:		sc.exe config winrm start= auto
 Output:		net start winrm
@@ -1521,11 +1521,11 @@ Build a Windows 2012 R2 VirtualBox VM with NAT'd network:
 ./modest.rb --action build --name win2k12r2vm01 --vm vbox --type packer --verbose
 
 Information:	Setting service name to _
-Information:	Setting OS name to 
+Information:	Setting OS name to
 Information:	Setting install service to: _
 Information:	Runing in verbose mode
 Setting:	Client name to: win2k12r2vm01
-Information:	Setting Operating System version to: 
+Information:	Setting Operating System version to:
 Information:	Home directory /Users/spindler
 Information:	Setting work directory to /Users/spindler/.mode
 Information:	Setting temporary directory to /Users/spindler/.mode
@@ -1547,12 +1547,12 @@ Information:	VirtualBox VM win2k12r2vm01 does not exist
 Information:	Building Packer Image /export/clients/packer/vbox/win2k12r2vm01/win2k12r2vm01.json
 Executing:	packer build /export/clients/packer/vbox/win2k12r2vm01/win2k12r2vm01.json
 Output:		virtualbox-iso output will be in this color.
-Output:		
+Output:
 Output:		Warnings for build 'virtualbox-iso':
-Output:		
+Output:
 Output:		* A checksum type of 'none' was specified. Since ISO files are so big,
 Output:		a checksum is highly recommended.
-Output:		
+Output:
 Output:		==> virtualbox-iso: Downloading or copying Guest additions
 Output:		    virtualbox-iso: Downloading or copying: file:///Applications/VirtualBox.app/Contents/MacOS/VBoxGuestAdditions.iso
 Output:		==> virtualbox-iso: Downloading or copying ISO
@@ -1584,7 +1584,7 @@ Output:		==> virtualbox-iso: Exporting virtual machine...
 Output:		    virtualbox-iso: Executing: export win2k12r2vm01 --output /export/clients/packer/vbox/win2k12r2vm01/images/win2k12r2vm01.ova
 Output:		==> virtualbox-iso: Unregistering and deleting virtual machine...
 Output:		Build 'virtualbox-iso' finished.
-Output:		
+Output:
 Output:		==> Builds finished. The artifacts of successful builds are:
 Output:		--> virtualbox-iso: VM files in directory: /export/clients/packer/vbox/win2k12r2vm01/images
 ```
@@ -1612,7 +1612,7 @@ Determining:	Default host IP
 Executing:	sudo sh -c 'ifconfig en0 |grep inet |grep -v inet6'
 Information:	Setting VM type to fusion
 Information:	Setting console mode to: text
-Information:	Setting model to: 
+Information:	Setting model to:
 Information:	Setting service name to rhel_7_2_x86_64
 Information:	Setting OS name to rhel
 Information:	Home directory /Users/spindler
@@ -1727,8 +1727,8 @@ Information:	Setting parameter rootpw to --iscrypted $1$VQrUWp1s$VseDK1mJQU6wsET
 Information:	Processing value for enabled_services
 Information:	Setting parameter enabled_services to avahi-daemon,ntp
 Information:	Processing value for disabled_services
-Information:	Setting parameter disabled_services to 
-Information:	Setting parameter disabled_services to 
+Information:	Setting parameter disabled_services to
+Information:	Setting parameter disabled_services to
 Information:	Processing value for services
 Information:	Setting parameter services to --enabled=avahi-daemon,ntp --disabled=
 Information:	Processing value for admin_username
@@ -1818,7 +1818,7 @@ selinux --enforcing
 authconfig --enableshadow --enablemd5
 timezone Australia/Victoria
 bootloader --location=mbr
-zerombr 
+zerombr
 clearpart --all --drives=sda --initlabel
 part /boot --fstype ext3 --size=200 --ondisk=sda
 part pv.2 --size=1 --grow --ondisk=sda
@@ -1962,115 +1962,115 @@ Output:		GUID:            00356e65-0000-4000-8000-82be052813f9
 Output:		DHCP:            Disabled
 Output:		IPAddress:       172.20.10.2
 Output:		NetworkMask:     255.255.255.240
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 82:be:05:28:13:f9
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-en5
-Output:		
+Output:
 Output:		Name:            en0: Wi-Fi (AirPort)
 Output:		GUID:            00306e65-0000-4000-8000-b8e85634d430
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: b8:e8:56:34:d4:30
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-en0
-Output:		
+Output:
 Output:		Name:            en1: Thunderbolt 1
 Output:		GUID:            00316e65-0000-4000-8000-72000075a8a0
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 72:00:00:75:a8:a0
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-en1
-Output:		
+Output:
 Output:		Name:            en2: Thunderbolt 2
 Output:		GUID:            00326e65-0000-4000-8000-72000075a8a1
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 72:00:00:75:a8:a1
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-en2
-Output:		
+Output:
 Output:		Name:            p2p0
 Output:		GUID:            30703270-0000-4000-8000-0ae85634d430
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 0a:e8:56:34:d4:30
 Output:		MediumType:      Ethernet
 Output:		Status:          Down
 Output:		VBoxNetworkName: HostInterfaceNetworking-p2p0
-Output:		
+Output:
 Output:		Name:            awdl0
 Output:		GUID:            6c647761-0030-4000-8000-5e43dc4d468c
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 5e:43:dc:4d:46:8c
 Output:		MediumType:      Ethernet
 Output:		Status:          Down
 Output:		VBoxNetworkName: HostInterfaceNetworking-awdl0
-Output:		
+Output:
 Output:		Name:            bridge0
 Output:		GUID:            64697262-6567-4030-8000-bae856437d00
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: ba:e8:56:43:7d:00
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-bridge0
-Output:		
+Output:
 Output:		Name:            vmnet1
 Output:		GUID:            656e6d76-3174-4000-8000-005056c00001
 Output:		DHCP:            Disabled
 Output:		IPAddress:       192.168.2.254
 Output:		NetworkMask:     255.255.255.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 00:50:56:c0:00:01
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-vmnet1
-Output:		
+Output:
 Output:		Name:            vmnet8
 Output:		GUID:            656e6d76-3874-4000-8000-005056c00008
 Output:		DHCP:            Disabled
 Output:		IPAddress:       192.168.39.1
 Output:		NetworkMask:     255.255.255.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 00:50:56:c0:00:08
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-vmnet8
-Output:		
+Output:
 Output:		Name:            gpd0
 Output:		GUID:            30647067-0000-4000-8000-025041000101
 Output:		DHCP:            Disabled
 Output:		IPAddress:       10.203.208.238
 Output:		NetworkMask:     255.255.255.255
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 02:50:41:00:01:01
 Output:		MediumType:      Ethernet
@@ -2186,14 +2186,14 @@ Information:	VMware Fusion VM rhel72vm01 does not exist
 Information:	Building Packer Image /export/clients/packer/fusion/rhel72vm01/rhel72vm01.json
 Executing:	packer build /export/clients/packer/fusion/rhel72vm01/rhel72vm01.json
 Output:		rhel72vm01 output will be in this color.
-Output:		
+Output:
 Output:		Warnings for build 'rhel72vm01':
-Output:		
+Output:
 Output:		* A checksum type of 'none' was specified. Since ISO files are so big,
 Output:		a checksum is highly recommended.
 Output:		* A shutdown_command was not specified. Without a shutdown command, Packer
 Output:		will forcibly halt the virtual machine, which may result in data loss.
-Output:		
+Output:
 Output:		==> rhel72vm01: Downloading or copying ISO
 Output:		    rhel72vm01: Downloading or copying: file:///Volumes/MicroSD/ISOs/rhel-server-7.2-x86_64-dvd.iso
 Output:		==> rhel72vm01: Creating virtual machine disk
@@ -2218,7 +2218,7 @@ Output:		    rhel72vm01: Unmounting floppy from VMX...
 Output:		    rhel72vm01: Detaching ISO from CD-ROM device...
 Output:		    rhel72vm01: Disabling VNC server...
 Output:		Build 'rhel72vm01' finished.
-Output:		
+Output:
 Output:		==> Builds finished. The artifacts of successful builds are:
 Output:		--> rhel72vm01: VM files in directory: /export/clients/packer/fusion/rhel72vm01/images
 ```
@@ -2238,7 +2238,7 @@ Information:	Determining	default host IP
 Information:	sudo sh -c 'ifconfig en0 |grep 'inet ' |grep -v inet6 |awk '{print $2}''
 Information:	Setting VM type to vbox
 Information:	Setting console mode to: text
-Information:	Setting model to: 
+Information:	Setting model to:
 Information:	Setting install mode to client
 Information:	Importing OVF file for Packer VirtualBox VM rhel71vb02
 Executing:	VBoxManage import '/export/clients/packer/vbox/rhel71vb02/images/rhel71vb02.ovf'
@@ -2247,8 +2247,8 @@ Interpreting /export/clients/packer/vbox/rhel71vb02/images/rhel71vb02.ovf...
 OK.
 0%...10%...20%...30%...40%...50%...60%...70%...80%...90%...100%
 Output:		Disks:
-Output:		  vmdisk1	20971520000	-1	http://www.vmware.com/interfaces/specifications/vmdk.html#streamOptimized	rhel71vb02-disk1.vmdk	-1	-1	
-Output:		
+Output:		  vmdisk1	20971520000	-1	http://www.vmware.com/interfaces/specifications/vmdk.html#streamOptimized	rhel71vb02-disk1.vmdk	-1	-1
+Output:
 Output:		Virtual system 0:
 Output:		 0: Suggested OS type: "RedHat_64"
 Output:		    (change with "--vsys 0 --ostype <type>"; use "list ostypes" to list all possible values)
@@ -2288,7 +2288,7 @@ Determining:	Default host IP
 Information:	sudo sh -c 'ifconfig en0 |grep 'inet ' |grep -v inet6 |awk '{print $2}''
 Information:	Setting VM type to vbox
 Information:	Setting console mode to: text
-Information:	Setting model to: 
+Information:	Setting model to:
 Information:	Setting install mode to client
 Information:    Checking VM rhel71vb02 exists
 Information:	VBoxManage list vms |grep -v 'inaccessible'
@@ -2296,14 +2296,14 @@ Information:	VirtualBox VM rhel71vb02 does not exist
 Information:	Building Packer Image /export/clients/packer/vbox/rhel71vb02/rhel71vb02.json
 Information:	packer build /export/clients/packer/vbox/rhel71vb02/rhel71vb02.json
 Output:		rhel71vb02 output will be in this color.
-Output:		
+Output:
 Output:		Warnings for build 'rhel71vb02':
-Output:		
+Output:
 Output:		* A checksum type of 'none' was specified. Since ISO files are so big,
 Output:		a checksum is highly recommended.
 Output:		* A shutdown_command was not specified. Without a shutdown command, Packer
 Output:		will forcibly halt the virtual machine, which may result in data loss.
-Output:		
+Output:
 Output:		==> rhel71vb02: Downloading or copying Guest additions
 Output:		    rhel71vb02: Downloading or copying: file:///Applications/VirtualBox.app/Contents/MacOS/VBoxGuestAdditions.iso
 Output:		==> rhel71vb02: Downloading or copying ISO
@@ -2329,7 +2329,7 @@ Output:		==> rhel71vb02: Exporting virtual machine...
 Output:		    rhel71vb02: Executing: export rhel71vb02 --output /export/clients/packer/vbox/rhel71vb02/images/rhel71vb02.ovf
 Output:		==> rhel71vb02: Unregistering and deleting virtual machine...
 Output:		Build 'rhel71vb02' finished.
-Output:		
+Output:
 Output:		==> Builds finished. The artifacts of successful builds are:
 Output:		--> rhel71vb02: VM files in directory: /export/clients/packer/vbox/rhel71vb02/images
 ```
@@ -2340,11 +2340,11 @@ Delete a Windows 2008 R2 VMware Fusion Packer VM configuration:
 ./modest.rb --action=delete --name=win2k8r2vm01 --vm=fusion --type=packer --verbose
 
 Information:	Setting service name to _
-Information:	Setting OS name to 
+Information:	Setting OS name to
 Information:	Setting install service to: _
 Information:	Runing in verbose mode
 Setting:	Client name to: win2k8r2vm01
-Information:	Setting Operating System version to: 
+Information:	Setting Operating System version to:
 Information:	Home directory /Users/spindler
 Information:	Setting work directory to /Users/spindler/.mode
 Information:	Setting temporary directory to /Users/spindler/.mode
@@ -2367,7 +2367,7 @@ Information:	Deleting directory /export/clients/packer/fusion/win2k8r2vm01/image
 Create a Windows 2008 R2 VMware Fusion Packer VM configuration:
 
 ```
-./modest.rb --action create --name win2k8r2vm01 --mac 00:50:56:34:4E:7B --ip 192.168.2.102 --type packer --os win --vm fusion --file /export/isos/7601.17514.101119-1850_x64fre_server_eval_en-us-GRMSXEVAL_EN_DVD.iso --verbose --defaults
+./modest.rb --action create --name win2k8r2vm01 --mac 00:50:56:34:4E:7B --ip 192.168.2.102 --type packer --os-type win --vm fusion --file /export/isos/7601.17514.101119-1850_x64fre_server_eval_en-us-GRMSXEVAL_EN_DVD.iso --verbose --defaults
 
 /Users/spindler/Code/mode/methods/pk_client.rb:476: warning: duplicated key at line 480 ignored: :ssh_wait_timeout
 Information:	Processing: /export/isos/7601.17514.101119-1850_x64fre_server_eval_en-us-GRMSXEVAL_EN_DVD.iso
@@ -2414,7 +2414,7 @@ Information:	Setting work directory to /Users/spindler/.mode
 Information:	Setting temporary directory to /Users/spindler/.mode
 Information:	Setting VM type to fusion
 Information:	Setting console mode to: text
-Information:	Setting model to: 
+Information:	Setting model to:
 Information:	Processing: /export/isos/7601.17514.101119-1850_x64fre_server_eval_en-us-GRMSXEVAL_EN_DVD.iso
 Checking:	Existing mounts
 Executing:	df |awk '{print $NF}' |grep '^/cdrom$'
@@ -2542,8 +2542,8 @@ Information:	Setting parameter admin_fullname to Sys Admin
 Information:	Processing value for admin_password
 Information:	Setting parameter admin_password to YYYY
 Information:	Processing value for license_key
-Information:	Setting parameter license_key to 
-Information:	Setting parameter license_key to 
+Information:	Setting parameter license_key to
+Information:	Setting parameter license_key to
 Information:	Processing value for ip_address
 Information:	Setting parameter ip_address to 192.168.2.102
 Information:	Processing value for gateway_address
@@ -2878,103 +2878,103 @@ Output:		GUID:            00306e65-0000-4000-8000-b8e85634d430
 Output:		DHCP:            Disabled
 Output:		IPAddress:       192.168.1.169
 Output:		NetworkMask:     255.255.255.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: b8:e8:56:34:d4:30
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-en0
-Output:		
+Output:
 Output:		Name:            en1: Thunderbolt 1
 Output:		GUID:            00316e65-0000-4000-8000-72000075a8a0
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 72:00:00:75:a8:a0
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-en1
-Output:		
+Output:
 Output:		Name:            en2: Thunderbolt 2
 Output:		GUID:            00326e65-0000-4000-8000-72000075a8a1
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 72:00:00:75:a8:a1
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-en2
-Output:		
+Output:
 Output:		Name:            p2p0
 Output:		GUID:            30703270-0000-4000-8000-0ae85634d430
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 0a:e8:56:34:d4:30
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-p2p0
-Output:		
+Output:
 Output:		Name:            awdl0
 Output:		GUID:            6c647761-0030-4000-8000-5e43dc4d468c
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 5e:43:dc:4d:46:8c
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-awdl0
-Output:		
+Output:
 Output:		Name:            bridge0
 Output:		GUID:            64697262-6567-4030-8000-bae856437d00
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: ba:e8:56:43:7d:00
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-bridge0
-Output:		
+Output:
 Output:		Name:            vmnet1
 Output:		GUID:            656e6d76-3174-4000-8000-005056c00001
 Output:		DHCP:            Disabled
 Output:		IPAddress:       192.168.2.254
 Output:		NetworkMask:     255.255.255.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 00:50:56:c0:00:01
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-vmnet1
-Output:		
+Output:
 Output:		Name:            vmnet8
 Output:		GUID:            656e6d76-3874-4000-8000-005056c00008
 Output:		DHCP:            Disabled
 Output:		IPAddress:       192.168.39.1
 Output:		NetworkMask:     255.255.255.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 00:50:56:c0:00:08
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-vmnet8
-Output:		
+Output:
 Output:		Name:            gpd0
 Output:		GUID:            30647067-0000-4000-8000-025041000101
 Output:		DHCP:            Disabled
 Output:		IPAddress:       10.203.208.238
 Output:		NetworkMask:     255.255.255.255
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 02:50:41:00:01:01
 Output:		MediumType:      Ethernet
@@ -3107,11 +3107,11 @@ Build a Windows 2008 R2 VMware Fusion Packer VM:
 
 Information:	Setting Install Service to Packer
 Information:	Setting service name to _
-Information:	Setting OS name to 
+Information:	Setting OS name to
 Information:	Setting install service to: _
 Information:	Runing in verbose mode
 Setting:	Client name to: win2k8r2vm01
-Information:	Setting Operating System version to: 
+Information:	Setting Operating System version to:
 Information:	Home directory /Users/spindler
 Information:	Setting work directory to /Users/spindler/.mode
 Information:	Setting temporary directory to /Users/spindler/.mode
@@ -3130,12 +3130,12 @@ Information:	VMware Fusion VM win2k8r2vm01 does not exist
 Information:	Building Packer Image /export/clients/packer/fusion/win2k8r2vm01/win2k8r2vm01.json
 Executing:	packer build /export/clients/packer/fusion/win2k8r2vm01/win2k8r2vm01.json
 Output:		win2k8r2vm01 output will be in this color.
-Output:		
+Output:
 Output:		Warnings for build 'win2k8r2vm01':
-Output:		
+Output:
 Output:		* A checksum type of 'none' was specified. Since ISO files are so big,
 Output:		a checksum is highly recommended.
-Output:		
+Output:
 Output:		==> win2k8r2vm01: Downloading or copying ISO
 Output:		    win2k8r2vm01: Downloading or copying: file:///Volumes/MicroSD/ISOs/7601.17514.101119-1850_x64fre_server_eval_en-us-GRMSXEVAL_EN_DVD.iso
 Output:		==> win2k8r2vm01: Creating floppy disk...
@@ -3164,7 +3164,7 @@ Output:		    win2k8r2vm01: Unmounting floppy from VMX...
 Output:		    win2k8r2vm01: Detaching ISO from CD-ROM device...
 Output:		    win2k8r2vm01: Disabling VNC server...
 Output:		Build 'win2k8r2vm01' finished.
-Output:		
+Output:
 Output:		==> Builds finished. The artifacts of successful builds are:
 Output:		--> win2k8r2vm01: VM files in directory: /export/clients/packer/fusion/win2k8r2vm01/images
 ```
@@ -3218,7 +3218,7 @@ Information:	Setting work directory to /Users/spindler/.mode
 Information:	Setting temporary directory to /Users/spindler/.mode
 Information:	Setting VM type to fusion
 Information:	Setting console mode to: text
-Information:	Setting model to: 
+Information:	Setting model to:
 Information:	Processing: /export/isos/en_windows_server_2012_r2_with_update_x64_dvd_4065220.iso
 Checking:	Existing mounts
 Executing:	df |awk '{print $NF}' |grep '^/cdrom$'
@@ -3344,8 +3344,8 @@ Information:	Setting parameter admin_fullname to Sys Admin
 Information:	Processing value for admin_password
 Information:	Setting parameter admin_password to YYYY
 Information:	Processing value for license_key
-Information:	Setting parameter license_key to 
-Information:	Setting parameter license_key to 
+Information:	Setting parameter license_key to
+Information:	Setting parameter license_key to
 Information:	Processing value for ip_address
 Information:	Setting parameter ip_address to 192.168.2.103
 Information:	Processing value for gateway_address
@@ -3674,103 +3674,103 @@ Output:		GUID:            00306e65-0000-4000-8000-b8e85634d430
 Output:		DHCP:            Disabled
 Output:		IPAddress:       192.168.1.76
 Output:		NetworkMask:     255.255.255.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: b8:e8:56:34:d4:30
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-en0
-Output:		
+Output:
 Output:		Name:            en1: Thunderbolt 1
 Output:		GUID:            00316e65-0000-4000-8000-72000075a8a0
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 72:00:00:75:a8:a0
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-en1
-Output:		
+Output:
 Output:		Name:            en2: Thunderbolt 2
 Output:		GUID:            00326e65-0000-4000-8000-72000075a8a1
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 72:00:00:75:a8:a1
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-en2
-Output:		
+Output:
 Output:		Name:            p2p0
 Output:		GUID:            30703270-0000-4000-8000-0ae85634d430
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 0a:e8:56:34:d4:30
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-p2p0
-Output:		
+Output:
 Output:		Name:            awdl0
 Output:		GUID:            6c647761-0030-4000-8000-e2d79fa65444
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: e2:d7:9f:a6:54:44
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-awdl0
-Output:		
+Output:
 Output:		Name:            bridge0
 Output:		GUID:            64697262-6567-4030-8000-bae856437d00
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: ba:e8:56:43:7d:00
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-bridge0
-Output:		
+Output:
 Output:		Name:            vmnet1
 Output:		GUID:            656e6d76-3174-4000-8000-005056c00001
 Output:		DHCP:            Disabled
 Output:		IPAddress:       192.168.2.254
 Output:		NetworkMask:     255.255.255.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 00:50:56:c0:00:01
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-vmnet1
-Output:		
+Output:
 Output:		Name:            vmnet8
 Output:		GUID:            656e6d76-3874-4000-8000-005056c00008
 Output:		DHCP:            Disabled
 Output:		IPAddress:       192.168.39.1
 Output:		NetworkMask:     255.255.255.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 00:50:56:c0:00:08
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-vmnet8
-Output:		
+Output:
 Output:		Name:            gpd0
 Output:		GUID:            30647067-0000-4000-8000-025041000101
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 02:50:41:00:01:01
 Output:		MediumType:      Ethernet
@@ -3910,11 +3910,11 @@ Build a Windows 2012 R2 VMware Fusion Packer VM:
 ./modest.rb --action build --name win2k12r2vm01 --vm fusion --type packer --verbose
 
 Information:	Setting service name to _
-Information:	Setting OS name to 
+Information:	Setting OS name to
 Information:	Setting install service to: _
 Information:	Runing in verbose mode
 Setting:	Client name to: win2k12r2vm01
-Information:	Setting Operating System version to: 
+Information:	Setting Operating System version to:
 Information:	Home directory /Users/spindler
 Information:	Setting work directory to /Users/spindler/.mode
 Information:	Setting temporary directory to /Users/spindler/.mode
@@ -3933,12 +3933,12 @@ Information:	VMware Fusion VM win2k12r2vm01 does not exist
 Information:	Building Packer Image /export/clients/packer/fusion/win2k12r2vm01/win2k12r2vm01.json
 Executing:	packer build /export/clients/packer/fusion/win2k12r2vm01/win2k12r2vm01.json
 Output:		win2k12r2vm01 output will be in this color.
-Output:		
+Output:
 Output:		Warnings for build 'win2k12r2vm01':
-Output:		
+Output:
 Output:		* A checksum type of 'none' was specified. Since ISO files are so big,
 Output:		a checksum is highly recommended.
-Output:		
+Output:
 Output:		==> win2k12r2vm01: Downloading or copying ISO
 Output:		    win2k12r2vm01: Downloading or copying: file:///Volumes/MicroSD/ISOs/en_windows_server_2012_r2_with_update_x64_dvd_4065220.iso
 Output:		==> win2k12r2vm01: Creating floppy disk...
@@ -3966,7 +3966,7 @@ Output:		    win2k12r2vm01: Unmounting floppy from VMX...
 Output:		    win2k12r2vm01: Detaching ISO from CD-ROM device...
 Output:		    win2k12r2vm01: Disabling VNC server...
 Output:		Build 'win2k12r2vm01' finished.
-Output:		
+Output:
 Output:		==> Builds finished. The artifacts of successful builds are:
 Output:		--> win2k12r2vm01: VM files in directory: /export/clients/packer/fusion/win2k12r2vm01/images
 ```

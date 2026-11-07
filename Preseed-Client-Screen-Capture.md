@@ -4,7 +4,7 @@ Linux Preseed Deployment Using Packer
 This example involves creating a packer configuration with the following command:
 
 ```
-./modest.rb --action create --name ubuntu160401vm01 --mac 00:50:56:34:4E:7A --ip 192.168.2.111 --type packer --os ubuntu --vm fusion --file /export/isos/ubuntu-16.04.1-server-amd64.iso --defaults --verbose
+./modest.rb --action create --name ubuntu160401vm01 --mac 00:50:56:34:4E:7A --ip 192.168.2.111 --type packer --os-type ubuntu --vm fusion --file /export/isos/ubuntu-16.04.1-server-amd64.iso --defaults --verbose
 ```
 
 Then building it with the following command:

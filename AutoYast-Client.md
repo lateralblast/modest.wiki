@@ -143,8 +143,8 @@ Setting:        Parameter rootpw to --iscrypted $1$ja9/JEfA$.MnBqCefot3a7IwdLE.J
 Processing:     Value for enabled_services
 Setting:        Parameter enabled_services to avahi-daemon,ntp
 Processing:     Value for disabled_services
-Setting:        Parameter disabled_services to 
-Setting:        Parameter disabled_services to 
+Setting:        Parameter disabled_services to
+Setting:        Parameter disabled_services to
 Processing:     Value for services
 Setting:        Parameter services to --enabled=avahi-daemon,ntp --disabled=
 Processing:     Value for admin_user
@@ -2168,7 +2168,7 @@ Output:         next_state   none
 Output:         state_time   December  1, 2014 05:48:38 PM EST
 Output:         logfile      /var/svc/log/network-dhcp-server:ipv4.log
 Output:         restarter    svc:/system/svc/restarter:default
-Output:         contract_id  147 
+Output:         contract_id  147
 Output:         manifest     /lib/svc/manifest/network/dhcp/isc-dhcp-server.xml
 Output:         dependency   require_all/refresh svc:/milestone/multi-user (online)
 Output:         dependency   exclude_all/none svc:/network/dhcp-server (uninitialized)
@@ -2308,8 +2308,8 @@ Information:    Setting parameter rootpw to --iscrypted $1$eV51F8wo$tTYvBa5AhwOO
 Information:    Processing value for enabled_services
 Information:    Setting parameter enabled_services to avahi-daemon,ntp
 Information:    Processing value for disabled_services
-Information:    Setting parameter disabled_services to 
-Information:    Setting parameter disabled_services to 
+Information:    Setting parameter disabled_services to
+Information:    Setting parameter disabled_services to
 Information:    Processing value for services
 Information:    Setting parameter services to --enabled=avahi-daemon,ntp --disabled=
 Information:    Processing value for admin_username
@@ -4341,7 +4341,7 @@ Output:         next_state   none
 Output:         state_time   March  9, 2016 01:58:35 PM AEDT
 Output:         logfile      /var/svc/log/network-dhcp-server:ipv4.log
 Output:         restarter    svc:/system/svc/restarter:default
-Output:         contract_id  259 
+Output:         contract_id  259
 Output:         manifest     /lib/svc/manifest/network/dhcp/isc-dhcp-server.xml
 Output:         dependency   require_all/refresh svc:/milestone/multi-user (online)
 Output:         dependency   exclude_all/none svc:/network/dhcp-server (uninitialized)

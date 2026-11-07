@@ -279,7 +279,7 @@ If you wish to disconnect from this session use CTRL-Q
 Preseed client configuration using defaults:
 
 ```
-./modest.rb --method ps --action create --name ubuntu1310vm01 --mac 08:00:27:BA:34:7C --arch x86_64 --ip 192.168.1.196 --service ubuntu_13_10_x86_64 --defaults --verbose 
+./modest.rb --method ps --action create --name ubuntu1310vm01 --mac 08:00:27:BA:34:7C --arch x86_64 --ip 192.168.1.196 --service ubuntu_13_10_x86_64 --defaults --verbose
 Information:    Running in verbose mode
 Information:    Home directory /root
 Information:    Setting work directory to /opt/modest

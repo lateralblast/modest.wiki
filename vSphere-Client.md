@@ -179,7 +179,7 @@ These commands are run on the deployment server.
 List ESXi clients:
 
 ```
-./modest.rb --action list --os vsphere
+./modest.rb --action list --os-type vsphere
 VSphere clients:
 vmware55vm01.cfg service - vmware_5_5_0_x86_64
 ```
@@ -196,7 +196,7 @@ Information:    Setting client IP address is 192.168.3.101
 Information:    Setting install service name to: vmware_6_0_0_x86_64
 Information:    Setting client MAC address to: 08:00:27:61:B7:AD
 Information:    Setting console mode to: text
-Information:    Setting model to: 
+Information:    Setting model to:
 Information:    Setting install service to: vmware_6_0_0_x86_64
 Determining:    Default host IP
 Executing:      ipadm show-addr net0 |grep net |head -1 |awk '{print $4}' |cut -f1 -d'/'
@@ -292,7 +292,7 @@ Output:         next_state   none
 Output:         state_time   July 25, 2015 09:02:53 AM AEST
 Output:         logfile      /var/svc/log/network-dhcp-server:ipv4.log
 Output:         restarter    svc:/system/svc/restarter:default
-Output:         contract_id  158 
+Output:         contract_id  158
 Output:         manifest     /lib/svc/manifest/network/dhcp/isc-dhcp-server.xml
 Output:         dependency   require_all/refresh svc:/milestone/multi-user (online)
 Output:         dependency   exclude_all/none svc:/network/dhcp-server (uninitialized)
@@ -473,7 +473,7 @@ Executing:      '/Applications/VMware Fusion.app/Contents/Library/vmrun' -T fusi
 Creating a VirtualBox vSphere VM:
 
 ```
-./modest.rb --action create --os vsphere --vm vbox --name vmware60vb01 --arch x86_64 --mac 08:00:27:61:B7:AD --verbose
+./modest.rb --action create --os-type vsphere --vm vbox --name vmware60vb01 --arch x86_64 --mac 08:00:27:61:B7:AD --verbose
 Information:	Runing in verbose mode
 Setting:	Client name to: vmware60vb01
 Information:	Setting client MAC address to: 08:00:27:61:B7:AD
@@ -547,103 +547,103 @@ Output:		GUID:            00356e65-0000-4000-8000-ec2880a34070
 Output:		DHCP:            Disabled
 Output:		IPAddress:       192.168.1.19
 Output:		NetworkMask:     255.255.255.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: ec:28:80:a3:40:70
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-en5
-Output:		
+Output:
 Output:		Name:            en0: Wi-Fi (AirPort)
 Output:		GUID:            00306e65-0000-4000-8000-b8e85634d430
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: b8:e8:56:34:d4:30
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-en0
-Output:		
+Output:
 Output:		Name:            en1: Thunderbolt 1
 Output:		GUID:            00316e65-0000-4000-8000-72000075a8a0
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 72:00:00:75:a8:a0
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-en1
-Output:		
+Output:
 Output:		Name:            en2: Thunderbolt 2
 Output:		GUID:            00326e65-0000-4000-8000-72000075a8a1
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 72:00:00:75:a8:a1
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-en2
-Output:		
+Output:
 Output:		Name:            p2p0
 Output:		GUID:            30703270-0000-4000-8000-0ae85634d430
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 0a:e8:56:34:d4:30
 Output:		MediumType:      Ethernet
 Output:		Status:          Down
 Output:		VBoxNetworkName: HostInterfaceNetworking-p2p0
-Output:		
+Output:
 Output:		Name:            awdl0
 Output:		GUID:            6c647761-0030-4000-8000-ca187765e37b
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: ca:18:77:65:e3:7b
 Output:		MediumType:      Ethernet
 Output:		Status:          Down
 Output:		VBoxNetworkName: HostInterfaceNetworking-awdl0
-Output:		
+Output:
 Output:		Name:            bridge0
 Output:		GUID:            64697262-6567-4030-8000-bae856437d00
 Output:		DHCP:            Disabled
 Output:		IPAddress:       0.0.0.0
 Output:		NetworkMask:     0.0.0.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: ba:e8:56:43:7d:00
 Output:		MediumType:      Ethernet
 Output:		Status:          Down
 Output:		VBoxNetworkName: HostInterfaceNetworking-bridge0
-Output:		
+Output:
 Output:		Name:            vmnet1
 Output:		GUID:            656e6d76-3174-4000-8000-005056c00001
 Output:		DHCP:            Disabled
 Output:		IPAddress:       192.168.2.1
 Output:		NetworkMask:     255.255.255.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 00:50:56:c0:00:01
 Output:		MediumType:      Ethernet
 Output:		Status:          Up
 Output:		VBoxNetworkName: HostInterfaceNetworking-vmnet1
-Output:		
+Output:
 Output:		Name:            vmnet8
 Output:		GUID:            656e6d76-3874-4000-8000-005056c00008
 Output:		DHCP:            Disabled
 Output:		IPAddress:       192.168.32.1
 Output:		NetworkMask:     255.255.255.0
-Output:		IPV6Address:     
+Output:		IPV6Address:
 Output:		IPV6NetworkMaskPrefixLength: 0
 Output:		HardwareAddress: 00:50:56:c0:00:08
 Output:		MediumType:      Ethernet
@@ -737,7 +737,7 @@ Setting:	Client name to: vmware60u01vm01
 Information:	Setting client IP address is 192.168.2.101
 Information:	Setting client MAC address to: 7F:00:27:61:B7:AD
 Information:	Setting console mode to: text
-Information:	Setting model to: 
+Information:	Setting model to:
 Determining:	Default host IP
 Executing:	ifconfig eth0 |grep 'inet ' |head -1 |awk '{print $2}'
 Output:		addr:192.168.2.100
@@ -768,7 +768,7 @@ Executing:	rpm -q dhcp
 Output:		dhcp-4.1.1-49.P1.el6.x86_64
 Information:	Checking firewall configuration for dhcp on 69/udp
 Executing:	iptables --list-rules |grep udp |grep 69
-Output:		-A INPUT -p udp -m udp --dport 69 -j ACCEPT 
+Output:		-A INPUT -p udp -m udp --dport 69 -j ACCEPT
 Checking:	dhcpd is installed
 Executing:	service dhcpd status |grep dead
 Checking:	httpd is installed
@@ -776,7 +776,7 @@ Executing:	rpm -q httpd
 Output:		httpd-2.2.15-45.el6.x86_64
 Information:	Checking firewall configuration for http on 80/tcp
 Executing:	iptables --list-rules |grep tcp |grep 80
-Output:		-A INPUT -p tcp -m tcp --dport 80 -j ACCEPT 
+Output:		-A INPUT -p tcp -m tcp --dport 80 -j ACCEPT
 Checking:	httpd is installed
 Executing:	service httpd status |grep dead
 Checking:	DHCPd config for subnet entry

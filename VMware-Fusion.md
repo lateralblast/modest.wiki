@@ -24,7 +24,7 @@ Create AutoYast (SuSE, OpenSuSE) Linux VMware Fusion VM:
 
 ```
 ./modest.rb --action create --method autoyast --vm fusion --name sles11sp2vm01 --arch x86_64 --mac 08:00:27:BA:34:7D
-./modest.rb --action create --os-type sles --vm fusion --name sles11sp2vm01 --arach x86_64 --mac 08:00:27:BA:34:7D
+./modest.rb --action create --os-type sles --vm fusion --name sles11sp2vm01 --arch x86_64 --mac 08:00:27:BA:34:7D
 ```
 
 Create Jumpstart (Solaris 2.6 - 10) VMware Fusion VM:
@@ -207,7 +207,7 @@ Determining:	Default host IP
 Executing:	sudo sh -c 'ifconfig en0 |grep 'inet ' |awk '{print $2}''
 Information:	Setting VM type to fusion
 Information:	Setting console mode to: text
-Information:	Setting model to: 
+Information:	Setting model to:
 Determining:	VMware Version
 Executing:	defaults read "/Applications/VMware Fusion.app/Contents/Info.plist" CFBundleShortVersionString
 Output:		7.1.1
@@ -342,7 +342,7 @@ Determining:	Default host IP
 Executing:	sudo sh -c 'ifconfig en0 |grep 'inet ' |grep -v inet6 |awk '{print $2}''
 Information:	Setting VM type to fusion
 Information:	Setting console mode to: text
-Information:	Setting model to: 
+Information:	Setting model to:
 Information:	Setting install file to: /Users/spindler/Documents/Cisco/Cisco_UCS_Platform_Emulator_3.0.1cPE1.ova
 Information:	Setting install type to: ova
 Warning:	Install method or OS not specified
@@ -354,7 +354,7 @@ Output:		Opening OVA source: /Users/spindler/Documents/Cisco/Cisco_UCS_Platform_
 Output:		The manifest validates
 Output:		Opening VMX target: /Users/spindler/Documents/Virtual Machines.localized/ucsemu301cvm01.vmwarevm/ucsemu301cvm01.vmx
 Output:		Writing VMX file: /Users/spindler/Documents/Virtual Machines.localized/ucsemu301cvm01.vmwarevm/ucsemu301cvm01.vmx
-Transfer Completed                    
+Transfer Completed
 Output:		Completed successfully
 Information:	Virtual Appliance /Users/spindler/Documents/Cisco/Cisco_UCS_Platform_Emulator_3.0.1cPE1.ova imported with VM name ucsemu301cvm01 and MAC address 36:3A:37:C9:C5:21
 ```

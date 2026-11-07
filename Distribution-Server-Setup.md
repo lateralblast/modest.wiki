@@ -5,15 +5,13 @@ previously discussed the Deployment Server is usually a VM residing on the host.
 Index
 -----
 
-- [AI](4.1.-AI-Server-Examples)
-- [Jumpstart](4.2.-Jumpstart-Server-Examples)
-- [Kickstart](4.3.-Kickstart-Server-Examples)
-- [LDom](4.4.-LDom-Server-Examples)
-- [LXC](4.5.-Linux-Container-Server-Examples)
-- [Preseed](4.6.-Preseed-Server-Examples)
-- [vShpere](4.7.-Sphere-Server-Examples)
-- [Zones](4.8.-Zone-Server-Examples)
-- [AutoYast](4.9-AutoYast-Server-Examples)
+- [AI](AI-Server)
+- [Jumpstart](Jumpstart-Server)
+- [Kickstart](Kickstart-Server)
+- [LDom](LDom-Server)
+- [Preseed](Preseed-Server)
+- [vSphere](vSphere-Server)
+- [AutoYast](AutoYast-Server)
 
 Deployment Server Overview
 --------------------------
@@ -78,7 +76,7 @@ The default host-only network layout for VMware Fusion is as follows:
 
 ```
 __ External network __ External Interface (e.g. en0)
-   e.g. 192.168.1.0    e.g. 192.168.1.100 
+   e.g. 192.168.1.0    e.g. 192.168.1.100
                                |
                                |
                             VM Host
@@ -94,14 +92,14 @@ __ External network __ External Interface (e.g. en0)
             |                   |                   |
             |                   |                   |
   Deployment Server        Test Server 1
-  e.g. 192.168.2.1         e.g 192.168.2.101                                     
+  e.g. 192.168.2.1         e.g 192.168.2.101
 ```
 
 The default host-only network layout for VirtualBox is as follows:
 
 ```
 __ External network __ External Interface (e.g. en0)
-   e.g. 192.168.1.0    e.g. 192.168.1.100 
+   e.g. 192.168.1.0    e.g. 192.168.1.100
                                |
                                |
                             VM Host
@@ -117,7 +115,7 @@ __ External network __ External Interface (e.g. en0)
             |                   |                   |
             |                   |                   |
   Deployment Server        Test Server 1
-  e.g. 192.168.3.1         e.g 192.168.3.101                                     
+  e.g. 192.168.3.1         e.g 192.168.3.101
 ```
 
 This step can be done by executing the following command for VirtualBox:
@@ -228,7 +226,7 @@ Install VirtualBox Guest Additions on Deployment Server VM (Solaris)
 An example installation of VirtualBox Guest Additions. The ISO is automatically
 to the VM during it's creation. Where possible installation is being added to
 the post install scripts. As the Deployment Server is the first VM created, this
-will need to be done manually. 
+will need to be done manually.
 
 Examples are provided for installing VMware tools in a VMware Fusion Guest VM
 at the end of this section.
@@ -373,7 +371,7 @@ Attach Guest Additions ISO to VirtualBox VM and run the following commands:
 mkdir /cdrom
 mount /dev/cdrom /cdrom
 cd /cdrom
-./VBoxLinuxAdditions.run 
+./VBoxLinuxAdditions.run
 Verifying archive integrity... All good.
 Uncompressing VirtualBox 5.0.0 Guest Additions for Linux............
 VirtualBox Guest Additions installer
@@ -541,17 +539,16 @@ gem install parseconfig
 gem install unix-crypt
 gem install netaddr
 gem install json
-gem install rmagick
-gem install fileutils
+gem install ssh-config
+gem install ipaddress
+gem install net-ssh
+gem install net-scp
 ```
 
 Optional gems:
 
 ```
-gem install nokogiri -- --use-system-libraries
-gem install mechanize
-gem install net-ssh
-gem install net-scp
+gem install aws-sdk
 ```
 
 Check server configuration:
@@ -662,15 +659,16 @@ gem install parseconfig
 gem install unix-crypt
 gem install netaddr
 gem install json
+gem install ssh-config
+gem install ipaddress
+gem install net-ssh
+gem install net-scp
 ```
 
 Optional gems:
 
 ```
-gem install nokogiri -- --use-system-libraries
-gem install mechanize
-gem install net-ssh
-gem install net-scp
+gem install aws-sdk
 ```
 
 
@@ -683,10 +681,8 @@ Each of the Server examples includes examples of creating an install service.
 - [Jumpstart](Jumpstart-Server)
 - [Kickstart](Kickstart-Server)
 - [LDom](LDom-Server)
-- [LXC](Linux-Container-Server)
 - [Preseed](Preseed-Server)
-- [vSphere](Sphere-Server)
-- [Zones](Zone-Server)
+- [vSphere](vSphere-Server)
 - [AutoYast](AutoYast-Server)
 
 Below is an example of adding a CentOS 7.0 Install service.
@@ -718,7 +714,7 @@ Kickstart services:
 centos_7_0_x86_64
 ```
 
-Refer to the [Client](5.-Client) for examples of adding clients to this install
+Refer to the [Usage](Usage) page for examples of adding clients to this install
 service.
 
 Verbose Examples
@@ -749,7 +745,7 @@ Information:  Setting work directory to /Users/spindler/.mode
 Information:  Setting temporary directory to /Users/spindler/.mode
 Information:  Setting VM type to fusion
 Information:  Setting console mode to text
-Information:  Setting model to 
+Information:  Setting model to
 Information:  Setting service name to sol_11_3_x86_64
 Information:  Setting OS name to sol
 Information:  Setting install mode to client
@@ -847,8 +843,8 @@ Information:  Setting parameter admin_sudoers to ALL=(ALL) ALL
 Information:  Processing value for admin_expire
 Information:  Setting parameter admin_expire to 0
 Information:  Processing value for system_identity
-Information:  Setting parameter system_identity to 
-Information:  Setting parameter system_identity to 
+Information:  Setting parameter system_identity to
+Information:  Setting parameter system_identity to
 Information:  Processing value for system_console
 Information:  Setting parameter system_console to sun
 Information:  Processing value for system_keymap
@@ -929,6 +925,6 @@ Information:  Setting OS name to sol
 Building created Packer config:
 
 ```
-./modest.rb --action build --vm fusion --name sol11u03vm01 
+./modest.rb --action build --vm fusion --name sol11u03vm01
 ```
 

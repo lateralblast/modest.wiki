@@ -86,7 +86,7 @@ A detailed example of adding a vSphere service from scratch using ISO (RedHat Li
 ./modest.rb --action add --file /export/isos/VMware/6.0/VMware-VMvisor-Installer-6.0.0.update01-3029758.x86_64.iso --verbose
 Information:	Runing in verbose mode
 Information:	Setting console mode to: text
-Information:	Setting model to: 
+Information:	Setting model to:
 Information:	Setting install file to: /export/isos/VMware/6.0/VMware-VMvisor-Installer-6.0.0.update01-3029758.x86_64.iso
 Information:	Setting install type to: iso
 Information:	Home directory /root
@@ -120,7 +120,7 @@ Information:	Checking firewall configuration for dhcp on 69/udp
 Executing:	iptables --list-rules |grep udp |grep 69
 Information:	Adding firewall rule for dhcp
 Executing:	iptables -I INPUT -p udp --dport 69 -j ACCEPT ; service iptables save
-Output:		iptables: Saving firewall rules to /etc/sys[  OK  ]ptables: 
+Output:		iptables: Saving firewall rules to /etc/sys[  OK  ]ptables:
 Checking:	dhcpd is installed
 Executing:	service dhcpd status |grep dead
 Checking:	httpd is installed
@@ -130,7 +130,7 @@ Information:	Checking firewall configuration for http on 80/tcp
 Executing:	iptables --list-rules |grep tcp |grep 80
 Information:	Adding firewall rule for http
 Executing:	iptables -I INPUT -p tcp --dport 80 -j ACCEPT ; service iptables save
-Output:		iptables: Saving firewall rules to /etc/sys[  OK  ]ptables: 
+Output:		iptables: Saving firewall rules to /etc/sys[  OK  ]ptables:
 Checking:	httpd is installed
 Executing:	service httpd status |grep dead
 Checking:	DHCPd config for subnet entry
@@ -172,7 +172,7 @@ HTTP request sent, awaiting response... 200 OK
 Length: 3043 (3.0K) [text/plain]
 Saving to: “/opt/mode/bin/rpm2cpio”
 
-100%[==========================================>] 3,043       --.-K/s   in 0s      
+100%[==========================================>] 3,043       --.-K/s   in 0s
 
 2015-11-07 08:30:12 (253 MB/s) - “/opt/mode/bin/rpm2cpio” saved [3043/3043]
 
@@ -207,7 +207,7 @@ HTTP request sent, awaiting response... 200 OK
 Length: 1214077 (1.2M) [application/x-rpm]
 Saving to: “/opt/mode/rpms/syslinux-4.02-7.2.el5.i386.rpm”
 
-100%[==========================================>] 1,214,077    247K/s   in 5.7s    
+100%[==========================================>] 1,214,077    247K/s   in 5.7s
 
 2015-11-07 08:30:24 (209 KB/s) - “/opt/mode/rpms/syslinux-4.02-7.2.el5.i386.rpm” saved [1214077/1214077]
 

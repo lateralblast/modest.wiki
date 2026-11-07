@@ -4,7 +4,7 @@ vSphere/ESXi Deployment Using Packer
 This example involves creating a packer configuration with the following command:
 
 ```
-./modest.rb --action create --name esx602vm01 --type packer --os vmware --vm fusion --file /export/isos/VMware-VMvisor-Installer-6.0.0.update02-3620759.x86_64.iso --ip 192.168.2.101
+./modest.rb --action create --name esx602vm01 --type packer --os-type vmware --vm fusion --file /export/isos/VMware-VMvisor-Installer-6.0.0.update02-3620759.x86_64.iso --ip 192.168.2.101
 ```
 
 Then building it with the following command:

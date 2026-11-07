@@ -5,14 +5,14 @@ AWS Packer Examples
 Using Packer to create an AWS config:
 
 ```
-./modest.rb --action create --vm aws --name test-mode-ap-southeast3 --ami test-mode-ap-southeast --type packer --defaults --admin centos
+./modest.rb --action create --vm aws --name test-mode-ap-southeast3 --ami test-mode-ap-southeast --type packer --defaults --adminuser centos
 ```
 
 Building a Packer AWS config:
 
 ```
-./modest.rb --action build --vm aws --name test-mode-ap-southeast3 --ami test-mode-ap-southeast --type packer --defaults --admin centos
-``` 
+./modest.rb --action build --vm aws --name test-mode-ap-southeast3 --ami test-mode-ap-southeast --type packer --defaults --adminuser centos
+```
 
 AWS Ansible Examples
 ---------------------
@@ -105,7 +105,7 @@ snap-be05a62f
 Connecting to an instance:
 
 ```
-./modest.rb --action connect --vm aws --id i-0def696bcca9dd07b --keyfile ~/Documents/test.pem --admin centos
+./modest.rb --action connect --vm aws --id i-0def696bcca9dd07b --keyfile ~/Documents/test.pem --adminuser centos
 ```
 
 Upload a file to the default AWS S3 bucket:
@@ -191,14 +191,14 @@ Create an EC2 security group:
 Add an IP rule to an EC2 security group:
 
 ```
-./modest.rb --action create --type iprule --group workshop --dir ingress --proto tcp --port 22
+./modest.rb --action create --type iprule --group workshop --dir ingress --proto tcp --ports 22
 Information:  Adding ingress rule to security group sg-4fa74528 (Protocol: tcp From: 22 To: 22 CIDR: 0.0.0.0/0)
 ```
 
 Delete an IP rule from an EC2 security group:
 
 ```
-./modest.rb --action delete --type iprule --group workshop --dir ingress --proto tcp --port 22
+./modest.rb --action delete --type iprule --group workshop --dir ingress --proto tcp --ports 22
 Information:  Deleting ingress rule to security group sg-4fa74528 (Protocol: tcp From: 22 To: 22 CIDR: 0.0.0.0/0)
 ```
 
@@ -209,7 +209,7 @@ Detailed Packer AWS Examples
 Creating a Packer AWS config:
 
 ```
-./modest.rb --action create --vm aws --name test-mode-ap-southeast3 --ami test-mode-ap-southeast --type packer --verbose --defaults --admin centos
+./modest.rb --action create --vm aws --name test-mode-ap-southeast3 --ami test-mode-ap-southeast --type packer --verbose --defaults --adminuser centos
 Information:	Setting target to vmware
 Information:	Setting format to VMDK
 Setting:	AWS AMI Name to test-mode-ap-southeast3
@@ -285,7 +285,7 @@ Information:	Contents of file /export/clients/packer/aws/test-mode-ap-southeast3
 Build Packer AWS config into AMI and instance:
 
 ```
-./modest.rb --action build --vm aws --name test-mode-ap-southeast3 --ami test-mode-ap-southeast --type packer --verbose --defaults --admin centos
+./modest.rb --action build --vm aws --name test-mode-ap-southeast3 --ami test-mode-ap-southeast --type packer --verbose --defaults --adminuser centos
 Information:	Setting target to vmware
 Information:	Setting format to VMDK
 Setting:	AWS AMI Name to test-mode-ap-southeast3
@@ -340,12 +340,12 @@ Output:		ap-southeast-2: ami-949da5f7
 Connecting to an AWS instance:
 
 ```
-./modest.rb --action connect --vm aws --id i-03e76f8477a46c33f --keyfile ~/Documents/test.pem --admin centos
+./modest.rb --action connect --vm aws --id i-03e76f8477a46c33f --keyfile ~/Documents/test.pem --adminuser centos
 The authenticity of host '13.55.40.19 (13.55.40.19)' can't be established.
 ECDSA key fingerprint is SHA256:Mi9+W4Jlhjjfeaoq4MWc036C/TujglL92crZjfnKZlk.
 Are you sure you want to continue connecting (yes/no)? yes
 Warning: Permanently added '13.55.40.19' (ECDSA) to the list of known hosts.
-[centos@ip-172-31-37-171 ~]$ 
+[centos@ip-172-31-37-171 ~]$
 ```
 
 Create a AWS CloudFormation Stack from a template in a bucket:

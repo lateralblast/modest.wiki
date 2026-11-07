@@ -66,7 +66,7 @@ At a high level the command does the following:
 
 - Copies ubuntu-20.04-server-cloudimg-amd64.img a new disk image
 - Resizes the image (default is 100G)
-- Create a cloud init config file (and network file if it's not DHCP) 
+- Create a cloud init config file (and network file if it's not DHCP)
 - Creates an image file using the files which is used for the installation
 - Starts installer
 

@@ -32,7 +32,7 @@ Subiquity Client Examples
 List Subiquity clients:
 
 ```
-./modest.rb --action list --method ci 
+./modest.rb --action list --method ci
 ```
 
 Create a subiquity client client that uses UEFI PXE boot that uses biosdevnames and eth1 as a network device:

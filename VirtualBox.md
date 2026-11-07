@@ -164,7 +164,7 @@ Add a share to a VirtualBox VM:
 Show VirtualBox VM information:
 
 ```
-./modest.rb --action show --vm vbox --vlient sol11u03vb01
+./modest.rb --action show --vm vbox --name sol11u03vb01
 ```
 
 Set VirtualBox VM Parameter:

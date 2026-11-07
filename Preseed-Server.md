@@ -18,10 +18,10 @@ The commands are split into three types:
     - Post install scripts
 
 This section refers to the server related commands. For the client related
-commands refer to the [Preseed Client Examples](5.6.-Preseed-Client-Examples).
+commands refer to the [Preseed Client Examples](Preseed-Client).
 
-For client creation commands refer to either the [VirtualBox Examples](3.1.-VirtualBox-Examples)
-or [VMware Fusion Examples](3.2.-VMware-Fusion-Examples).
+For client creation commands refer to either the [VirtualBox Examples](VirtualBox)
+or [VMware Fusion Examples](VMware-Fusion).
 
 Preseed Example Server Commands
 -------------------------------
@@ -158,7 +158,7 @@ Executing:      mkdir -p '/etc/netboot/ubuntu_14_10_x86_64/images'
 Creating:       /etc/netboot/ubuntu_14_10_x86_64/images/pxeboot
 Executing:      mkdir -p '/etc/netboot/ubuntu_14_10_x86_64/images/pxeboot'
 Copying:        PXE boot files from /export/repo/ubuntu_14_10_x86_64/install to /etc/netboot/ubuntu_14_10_x86_64/images/pxeboot
-Executing:      cd /etc/netboot/ubuntu_14_10_x86_64/images/pxeboot ; cp -r /export/repo/ubuntu_14_10_x86_64/install/* . 
+Executing:      cd /etc/netboot/ubuntu_14_10_x86_64/images/pxeboot ; cp -r /export/repo/ubuntu_14_10_x86_64/install/* .
 ```
 
 Create an Ubuntu 15.04 Preseed Install Service:
@@ -168,7 +168,7 @@ Create an Ubuntu 15.04 Preseed Install Service:
 
 Information:    Runing in verbose mode
 Information:    Setting console mode to: text
-Information:    Setting model to: 
+Information:    Setting model to:
 Information:    Setting install file to: /export/isos/ubuntu-15.04-server-amd64.iso
 Information:    Setting install type to: iso
 Information:    Home directory /root
@@ -236,5 +236,5 @@ Executing:      mkdir -p '/etc/netboot/ubuntu_15_04_x86_64/images'
 Creating:       /etc/netboot/ubuntu_15_04_x86_64/images/pxeboot
 Executing:      mkdir -p '/etc/netboot/ubuntu_15_04_x86_64/images/pxeboot'
 Copying:        PXE boot files from /export/repo/ubuntu_15_04_x86_64/install to /etc/netboot/ubuntu_15_04_x86_64/images/pxeboot
-Executing:      cd /etc/netboot/ubuntu_15_04_x86_64/images/pxeboot ; cp -r /export/repo/ubuntu_15_04_x86_64/install/* . 
+Executing:      cd /etc/netboot/ubuntu_15_04_x86_64/images/pxeboot ; cp -r /export/repo/ubuntu_15_04_x86_64/install/* .
 ```

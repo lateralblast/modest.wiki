@@ -29,7 +29,7 @@ Client based functions:
 - [AutoYast Client](AutoYast-Client) (SLES)
 - [Jumpstart Client](Jumpstart-Client) (Solaris 2.6, 7, 8, 9 & 10)
 - [Kickstart Client](Kickstart-Client) (RHEL, OEL, Fedora, CentOS, Scientific Linux)
-- [KVM Client](KVM-Client) (KVM)
+- [KVM](KVM) (KVM)
 - [LDom Client](LDom-Client) (Solaris 11)
 - [Preseed Client](Preseed-Client) (Debian, Ubuntu)
 - [vSphere Client](vSphere-Client) (ESXi)

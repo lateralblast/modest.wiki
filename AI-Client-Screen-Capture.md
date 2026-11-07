@@ -4,7 +4,7 @@ Solaris 11 Deployment Using Packer
 This example involves creating a packer configuration with the following command:
 
 ```
-./modest.rb --action create --name sol11u03vm02 --mac 00:50:56:34:4E:7A --ip 192.168.2.112 --type packer --os solaris --vm fusion --file /export/isos/sol-11_3-text-x86.iso --defaults --verbose
+./modest.rb --action create --name sol11u03vm02 --mac 00:50:56:34:4E:7A --ip 192.168.2.112 --type packer --os-type solaris --vm fusion --file /export/isos/sol-11_3-text-x86.iso --defaults --verbose
 ```
 
 Then building it with the following command:
@@ -37,7 +37,6 @@ On completion the VM is shutdown and an image is created.
 [[images/solaris19.png]]
 [[images/solaris20.png]]
 [[images/solaris21.png]]
-[[images/solaris22.png]]
 [[images/solaris23.png]]
 [[images/solaris24.png]]
 [[images/solaris25.png]]

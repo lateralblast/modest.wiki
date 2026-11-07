@@ -4,7 +4,7 @@ Linux Kickstart Deployment Using Packer
 This example involves creating a packer configuration with the following command:
 
 ```
-./modest.rb --action create --name rhel72vm01 --mac 00:50:56:34:4E:7A --ip 192.168.2.194 --type packer --os rhel --vm fusion --file /export/isos/rhel-server-7.2-x86_64-dvd.iso --defaults --verbose
+./modest.rb --action create --name rhel72vm01 --mac 00:50:56:34:4E:7A --ip 192.168.2.194 --type packer --os-type rhel --vm fusion --file /export/isos/rhel-server-7.2-x86_64-dvd.iso --defaults --verbose
 ```
 
 Then building it with the following command:

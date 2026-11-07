@@ -104,7 +104,7 @@ Executing:      pkg publisher | grep online
 Output:         solaris                     origin   online F file:///export/repo/sol_11_3/
 Information:    Setting apache allow range to 192.168.2 192.168.1.0
 Information:    Setting console mode to: text
-Information:    Setting model to: 
+Information:    Setting model to:
 Information:    Setting install type to: iso
 Information:    Setting service name to sles_12_x86_64
 Information:    Setting OS name to sles
