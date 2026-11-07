@@ -73,6 +73,8 @@ Command Line Examples
 
 [KVM Examples](KVM)
 
+[Checks and Installs](Checks)
+
 [ISO Management Examples](ISOs)
 
 [Solaris 2.6-10 Install Client Examples](Jumpstart-Client)

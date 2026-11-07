@@ -41,4 +41,5 @@ Client based functions:
 General
 -------
 
+- [Checks and Installs](Checks)
 - [ISOs](ISOs)
