@@ -100,6 +100,8 @@ Command Line Examples
 
 [Parallels Desktop Examples](Parallels)
 
+[Docker Examples](Docker)
+
 [Debian/Ubuntu Linux Based Preseed Client Examples](Preseed-Client)
 
 [Debian/Ubuntu Linux Based Preseed Distribution Server Examples](Preseed-Server)
