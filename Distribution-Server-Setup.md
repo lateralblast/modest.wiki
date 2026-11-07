@@ -19,7 +19,7 @@ Deployment Server Overview
 As I often need to test Solaris builds, especially Solaris 11 AI installs,
 I use Solaris 11 as the deployment server VM for all Operating Sytems.
 I generally run this VM and the VMs I build using it on MacOS X, so a lot of the
-provisioning code for the blank VMs is writen with MacOS X in mind.
+provisioning code for the blank VMs is written with MacOS X in mind.
 
 I have done some work to allow other Operating Systems such as OS X and Linux
 to be deployment servers, but Solaris 11 is the most tested. Currently AI is
@@ -186,7 +186,7 @@ To create a Solaris 11 VMware Fusion VM using Packer (this will automatically se
 ./modest.rb --action import --vm fusion --name sol11u03vm01 --type packer
 ```
 
-To boot the created (remember if you created it without packer you'll need to install and set up the OS manuall) VMware Fusion VM:
+To boot the created (remember if you created it without packer you'll need to install and set up the OS manually) VMware Fusion VM:
 
 ```
 ./modest.rb --action boot --vm fusion --name sol11u03vm01
@@ -211,7 +211,7 @@ To add a hosts file entry for your newly VirtualBox VM:
 ```
 
 Install Solaris 11 from CD. Make sure you have enough disks space for all the
-Operating Systems you wish to depoloy. Allowing 4-5G per OS you plan to deploy
+Operating Systems you wish to deploy. Allowing 4-5G per OS you plan to deploy
 is a good place to start.
 
 You could mount the install filesystems via NFS, loopback or shared filesystem,
@@ -432,7 +432,7 @@ cd vmware-tools-distrib
 Configure Deployment Server VM (Solaris)
 ----------------------------------------
 
-When chosing a Solaris 11 install type, choose large so that ruby gets installed
+When choosing a Solaris 11 install type, choose large so that ruby gets installed
 and you can use the script to skip some of the manual parts.
 
 Once the OS has been installed, all that needs to be done is configure the

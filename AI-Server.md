@@ -1,7 +1,7 @@
 
 AI (Auto Install) is the OS deployment technology for Solaris 11
 
-Server commands are run on the Deployment Server. Client configuation commands
+Server commands are run on the Deployment Server. Client configuration commands
 are run on the Deployment Server, and client creation commands are run on the host.
 
 The commands are split into three types:

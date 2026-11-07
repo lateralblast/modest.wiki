@@ -38,7 +38,7 @@ Configure a AY service (from ISO):
 ./modest.rb --action create --mode server --method autoyast --file /export/isos/SLES-11-SP2-DVD-x86_64-GM-DVD1.iso
 ```
 
-Or, allow mode to auto-detect the mode and method based on the name of the ISO:
+Or, allow MODEST to auto-detect the mode and method based on the name of the ISO:
 
 ```
 ./modest.rb --action create --file /export/isos/SLES-12-Server-DVD-x86_64-GM-DVD1.iso

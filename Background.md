@@ -1,18 +1,18 @@
 
-This section provides some background as to what mode is about and how it came
+This section provides some background as to what MODEST is about and how it came
 to be.
 
-How did mode come to be?
+How did MODEST come to be?
 ------------------------
 
-mode grew out of the need for a tool I could use for both testing and real
+MODEST grew out of the need for a tool I could use for both testing and real
 deployments. The reality of modern IT and large projects is things often don't
 go according to plan, things don't always run in sync, and valuable time can
 often be lost waiting for processes to kick in and start. It also grew from the
 need to be proactive and test new OS deployment technologies as soon as they
 became available so I knew what had changed from the previous release.
 
-It also grew out of a need for me not to be reliant on anyone else's processess.
+It also grew out of a need for me not to be reliant on anyone else's processes.
 For example, although every organisation has a process for getting machines into
 a Datacenter and networked, some of the necessary tasks like approval from the
 Security team before a network port can be enabled means a server can be delivered
@@ -35,7 +35,7 @@ This script is intended to work as a wrapper script on top of Solaris AI and
 other install services. It manages the configuration of the install server and
 the addition of clients.
 
-Although vendors package server and client configuration scrips for their
+Although vendors package server and client configuration scripts for their
 Operating Systems, additional modification is required to modify it for
 customer environments. For example adding local software packages and
 configurations.
@@ -50,15 +50,15 @@ unavailable behind firewalls.
 Similarly although vendors provide example configurations, copying them and
 editing them leads to the possibility of human error. This script asks a basic
 set of questions and output a valid error checked configuration file. This saves
-time and reduces the likely hood of error. It also makes sure sensible settings
+time and reduces the likelihood of error. It also makes sure sensible settings
 (such as security) are in place when the OS is installed.
 
 
-What does mode do?
+What does MODEST do?
 ------------------
 
 This script is intended to work as a wrapper script on top of Solaris AI and
-other  install services like Kickstart. It manages the configuration of the
+other install services like Kickstart. It manages the configuration of the
 install server and the addition of clients. It also assists with the creation
 of VMs (via VirtualBox or VMware).
 
@@ -79,5 +79,5 @@ behind firewalls.
 Similarly although vendors provide example configurations, copying them and
 editing them leads to the possibility of human error. This script asks a basic
 set of questions and output a valid error checked configuration file.
-This saves time and reduces the likely hood of error. It also makes sure sensible
+This saves time and reduces the likelihood of error. It also makes sure sensible
 settings (such as security) are in place when the OS is installed.

@@ -39,7 +39,7 @@ Create AutoYast client:
 ./modest.rb --action create --mode client --method autoyast --name sles11sp2vm01 --mac 08:00:27:BA:34:7D --arch x86_64 --ip 192.168.1.197 --service sles_11_2_x86_64
 ```
 
-Create AutoYast client, and let mode auto-detect architecture and method:
+Create AutoYast client, and let MODEST auto-detect architecture and method:
 
 ```
 ./modest.rb --action create --mode client --name sles12vm01 --mac 08:00:27:BA:34:7D --ip 192.168.2.103 --service sles_12_0_x86_64 --verbose --defaults

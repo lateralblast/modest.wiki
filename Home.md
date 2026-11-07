@@ -1,7 +1,7 @@
 Introduction
 ------------
 
-Mode: Multi Os Deployment Engine Server Tool
+MODEST: Multi OS Deployment Engine Server Tool
 
 A Ruby script to configure server and client configuration for PXE/DHCP and
 BOOTP based install services, eg:
@@ -14,11 +14,11 @@ BOOTP based install services, eg:
 - ESXi Kickstart services
 - Simplify creation of VirtualBox VMs
 - Simplify creation of VMware Fusion VMs
-- Simpllfy creation of Solaris Zones
+- Simplify creation of Solaris Zones
 - Simplify creation of Solaris VM Server for SPARC Control Domains
 - Linux Containers (Currently Ubuntu support only)
 
-This script is a wrapper which sits on top of the exisitng tools. It changes
+This script is a wrapper which sits on top of the existing tools. It changes
 defaults to be more suitable to customer environments, and sanity checks server
 and client configuration to ensure the chance of human error is reduced.
 By doing this the script reduces the time lost debugging installations, which
@@ -42,14 +42,19 @@ It does not support deploying physical machines, it does however support Windows
 License
 -------
 
-This software is licensed as CC-BA (Creative Commons By Attrbution)
+This software is licensed under the Creative Commons Attribution-NonCommercial-ShareAlike
+4.0 International License (CC BY-NC-SA 4.0).
 
-http://creativecommons.org/licenses/by/4.0/legalcode
+Copyright (c) Richard Spindler <richard@lateralblast.com.au>
+
+http://creativecommons.org/licenses/by-nc-sa/4.0/
+
+The full licence text is in the LICENSE file of the modest repository.
 
 Usage
 -----
 
-Mode is designed to be used in a number of scenarios:
+MODEST is designed to be used in a number of scenarios:
 
 - Testing vendor OS deployment technologies (e.g. Kickstart, Jumpstart etc)
   - PXE boot

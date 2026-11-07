@@ -8,7 +8,7 @@ Linux Container Creation:
 Oracle VM Server for SPARC:
 
 - Setup Control Domain based on a set of questions
-- Cleate Guest Domains based on a set of questions
+- Create Guest Domains based on a set of questions
 
 VirtualBox and VMware Fusion VM creation:
 
@@ -27,7 +27,7 @@ Solaris 11 AI:
   installation
 - Changes the default install service to use the local repository rather than
   the Oracle one
-- Changes the default grub configuration default to an autamated install rather
+- Changes the default grub configuration default to an automated install rather
   than an interactive one
 - Disables the default range based DHCP configuration and adds clients on an
   individual basis

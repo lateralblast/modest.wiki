@@ -60,7 +60,7 @@ A more complex example of creating a Cloud Init VM, importing host device with P
 --ip 192.168.122.10
 ```
 
-This exmaple above uses the cloud iamge ubuntu-20.04-server-cloudimg-amd64.img to create a VM called nvubuntu2040vm01
+This example above uses the cloud image ubuntu-20.04-server-cloudimg-amd64.img to create a VM called nvubuntu2040vm01
 
 At a high level the command does the following:
 
