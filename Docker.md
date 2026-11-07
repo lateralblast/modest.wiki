@@ -1,50 +1,54 @@
 Docker Examples
 ---------------
 
-MODEST has basic Docker support. It can list Docker containers and manage Docker client instances.
-The Docker server side (building an image that serves install files) is not finished, so this page
-covers only the client commands.
+MODEST can create Ubuntu Docker instances, list Docker containers, and delete instances. An instance
+is an Ubuntu container kept running, so it can be managed like a VM. The Docker server side (building
+an image that serves install files) is not finished.
 
 Requirements
 ------------
 
-- Docker: on macOS, Docker Desktop installed at `/Applications/Docker.app`. The tool stops with a
-  message if it is missing when creating a client.
-- Client creation and deletion use `docker-machine`. That tool is deprecated and is not installed
-  by MODEST, so these commands fail unless you install it yourself.
+- The `docker` command and a running Docker daemon. Docker Desktop, Colima or Homebrew's `docker` all
+  work. MODEST checks this with `docker info` and stops with a message if it fails.
+- Creating an instance pulls an image from Docker Hub, so the machine needs network access.
+
+Create an Ubuntu instance
+-------------------------
+
+    ./modest.rb --action create --vm docker --os ubuntu --release 26.04.1 --name ubuntu26041
+
+This runs `docker run` with an Ubuntu image for the requested release, kept running with
+`sleep infinity`. The image platform is the architecture of the host (for example `linux/arm64` on an
+Apple Silicon Mac, or `linux/amd64` on an Intel machine).
+
+- Ubuntu tags such as `26.04.1` are not always published as Docker images. If the exact release is
+  not published, the release line is used (for example `26.04`), and MODEST prints a warning saying so.
+- `--os` is a short form of `--os-type`.
+
+Use `--dryrun` to see the command without running it:
+
+    ./modest.rb --dryrun --action create --vm docker --os ubuntu --release 26.04.1 --name ubuntu26041
 
 List containers
 ---------------
 
     ./modest.rb --action list --vm docker
 
-This runs `docker ps` and prints the running containers when `--verbose` is given:
+This runs `docker ps` and prints the running containers, and `docker image list` lists the images.
 
-    ./modest.rb --verbose --action list --vm docker
+Delete an instance
+------------------
 
-Create a client
----------------
+    ./modest.rb --action delete --vm docker --name ubuntu26041
 
-    ./modest.rb --action create --vm docker --name dockervm01
-
-This runs `docker-machine create` for the client. Use `--dryrun` to see the steps without
-changing anything:
-
-    ./modest.rb --dryrun --action create --vm docker --name dockervm01
-
-Delete a client
----------------
-
-    ./modest.rb --action delete --vm docker --name dockervm01
-
-This runs `docker-machine rm --force` for the client. It needs `docker-machine`, as above.
+This runs `docker rm -f` on the instance.
 
 Status
 ------
 
-- Listing containers has been run in dry-run only, and the output formatting has been checked with
-  stubbed `docker ps` output.
-- Creating and deleting clients has been checked in dry-run only. `docker-machine` is not installed
-  on the machine used for testing, so a real create or delete has not been run.
-- The Docker server side is not finished: the Dockerfile it generates is not valid, and it does
-  not build an image.
+- Create has been run for real: `ubuntu26041` was created from `ubuntu:26.04` on an Apple Silicon Mac,
+  and `docker exec` reports Ubuntu 26.04 with the host architecture.
+- Listing has been run for real, and the list output is checked.
+- Delete and `--action execute` have not been run for real.
+- The Docker server side is not finished: the Dockerfile it generates is not valid, and it does not
+  build an image.
