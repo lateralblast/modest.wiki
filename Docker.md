@@ -41,7 +41,7 @@ Delete an instance
 
     ./modest.rb --action delete --vm docker --name ubuntu26041
 
-This runs `docker rm -f` on the instance.
+This runs `docker rm -f` on the instance, which removes the container. Use `--dryrun` to see the command without running it.
 
 Status
 ------
@@ -49,6 +49,6 @@ Status
 - Create has been run for real: `ubuntu26041` was created from `ubuntu:26.04` on an Apple Silicon Mac,
   and `docker exec` reports Ubuntu 26.04 with the host architecture.
 - Listing has been run for real, and the list output is checked.
-- Delete and `--action execute` have not been run for real.
+- Delete has been run for real: `ubuntu26041` was removed with `docker rm -f`, and a second delete reports that it does not exist.
 - The Docker server side is not finished: the Dockerfile it generates is not valid, and it does not
   build an image.
