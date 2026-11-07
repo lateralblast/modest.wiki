@@ -98,6 +98,8 @@ Command Line Examples
 
 [Multipass Examples](Multipass)
 
+[Parallels Desktop Examples](Parallels)
+
 [Debian/Ubuntu Linux Based Preseed Client Examples](Preseed-Client)
 
 [Debian/Ubuntu Linux Based Preseed Distribution Server Examples](Preseed-Server)
@@ -111,6 +113,8 @@ Command Line Examples
 [VirtualBox Management Examples](VirtualBox)
 
 [VMware Fusion Management Examples](VMware-Fusion)
+
+[Checks and Installs](Checks)
 
 [vSphere/ESXi Client Examples](vSphere-Client)
 

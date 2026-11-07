@@ -14,6 +14,16 @@ VirtualBox and VMware Fusion VM creation:
 
 - Can create VMs to speed up the automation of testing new images
 
+Parallels Desktop VM creation (macOS):
+
+- Creates Parallels VMs from an install ISO, and checks Parallels Desktop is installed
+
+Checks and installs:
+
+- `--check` reports whether VirtualBox, VMware Fusion or Workstation, Parallels Desktop,
+  or a DHCP, TFTP or dnsmasq service is set up, and `--install` installs the missing
+  product where it can (VirtualBox, Parallels Desktop, and the VirtualBox Extension Pack)
+
 Solaris Zone Creation:
 
 - Asks a set of questions to generate a template and then install a zone
