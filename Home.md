@@ -116,6 +116,8 @@ Command Line Examples
 
 [VMware Fusion Management Examples](VMware-Fusion)
 
+[Headless Console Examples](Headless-Console)
+
 [Checks and Installs](Checks)
 
 [vSphere/ESXi Client Examples](vSphere-Client)
