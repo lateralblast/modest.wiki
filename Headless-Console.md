@@ -42,7 +42,15 @@ This stops the VM if it is running, starts it with no window, and connects the t
 Reconnect without rebooting
 ---------------------------
 
-The console is a Unix socket under the export directory, so you can reconnect at any time:
+Connect to a running VM's console with:
+
+```
+./modest.rb --action connect --vm fusion --name ubuntu2604vm01
+```
+
+The command checks that the VM exists, is running and has a console. If it does not, it says why and exits. Ctrl-] disconnects.
+
+The console is a Unix socket under the export directory, so `socat` can also connect to it directly:
 
 ```
 socat - UNIX-CONNECT:~/Documents/modest/export/state/consoles/ubuntu2604vm01.sock
